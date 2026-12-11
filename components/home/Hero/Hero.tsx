@@ -39,16 +39,16 @@ const Hero = () => {
           data-aos="fade-up"
           className="mt-8 text-3xl font-bold leading-tight text-white sm:text-4xl md:text-5xl lg:text-6xl"
         >
-          Building <span className="text-cyan-200">modern web applications</span>,{" "}
-          <span className="text-cyan-200">scalable APIs</span> &amp;{" "}
-          <span className="text-cyan-200">enterprise systems.</span>
+          Building <span className="text-cyan-200">modern web applications</span>{" "}
+          &amp;{" "}
+          <span className="text-cyan-200">learning full-stack development.</span>
         </h1>
 
         {/* Typewriter roles */}
         <div
           data-aos="fade-up"
           data-aos-delay="150"
-          className="mt-6 min-h-[2rem] text-lg font-semibold text-cyan-300 sm:text-xl md:text-2xl"
+          className="mt-6 min-h-8 text-lg font-semibold text-cyan-300 sm:text-xl md:text-2xl"
         >
           <Typewriter
             options={{
