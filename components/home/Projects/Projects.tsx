@@ -62,16 +62,19 @@ const Projects = () => {
                     <FaGithub />
                     <span>GitHub</span>
                   </a>
-                  {/* Opens the live project in a new tab so the portfolio stays open */}
-                  <a
-                    href={project.live}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center space-x-2 text-sm font-medium text-white transition-colors hover:text-cyan-300"
-                  >
-                    <FaExternalLinkAlt className="h-3 w-3" />
-                    <span>Live</span>
-                  </a>
+
+                  {/* Live button only shows if the project has a live link */}
+                  {project.live ? (
+                    <a
+                      href={project.live}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center space-x-2 text-sm font-medium text-white transition-colors hover:text-cyan-300"
+                    >
+                      <FaExternalLinkAlt className="h-3 w-3" />
+                      <span>Live</span>
+                    </a>
+                  ) : null}
                 </div>
               </div>
             </article>
