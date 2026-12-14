@@ -47,7 +47,7 @@ export interface ProjectItem {
   image: string;
   tags: string[];
   github: string;
-  live: string;
+  live?: string;
 }
 
 export interface SkillItem {
@@ -204,37 +204,45 @@ export const education: ResumeItem[] = [
 export const projects: ProjectItem[] = [
   {
     id: 1,
+    title: "Secure Asset Tracker",
+    description:
+      "Full-stack asset tracking platform built with Next.js and migrated to GraphQL APIs during my InPro Academy internship.",
+    image: "/images/project-1.svg",
+    tags: ["Next.js", "GraphQL", "TypeScript"],
+    github: "https://github.com/nepalisubasworks/secure-asset-tracker",
+    // live: "https://your-asset-tracker-link.vercel.app", // remove the // when hosted
+  },
+  {
+    id: 2,
     title: "Personal Developer Portfolio",
     description:
       "Responsive portfolio featuring interactive particles, scroll animations, and modular Next.js architecture.",
     image: "/images/project-2.svg",
     tags: ["Next.js", "TypeScript", "Tailwind CSS"],
-    github: SITE.github,
-    live: `https://${SITE.domain}`,
+    github: "https://github.com/nepalisubasworks/portfolio",
+    // No live line here on purpose: this card shows GitHub only.
   },
-
   {
-    id: 2,
+    id: 3,
     title: "Student Registration Record System",
     description:
       "Academic record management web application created for fourth-semester System Analysis and Design.",
     image: "/images/project-4.svg",
     tags: ["HTML", "CSS", "PHP", "MySQL"],
     github: "https://github.com/nepalisubasworks/bs-university-student-system",
-    live: "#projects",
+    // live: "https://your-php-hosting-link.com", // remove the // when hosted
   },
   {
-    id: 3,
+    id: 4,
     title: "Futsal Management System",
     description:
       "Work in progress: a Next.js web app for managing futsal court bookings, schedules, and players.",
     image: "/images/futsal.png",
     tags: ["Next.js", "TypeScript", "In Progress"],
-    github: SITE.github,
-    live: "#projects",
+    github: "https://github.com/nepalisubasworks",
+    // live: "https://your-futsal-link.vercel.app", // remove the // when hosted
   },
 ];
-
 /* ------------------------------------------------------------------ */
 /* Skills                                                              */
 /* ------------------------------------------------------------------ */
