@@ -204,16 +204,6 @@ export const education: ResumeItem[] = [
 export const projects: ProjectItem[] = [
   {
     id: 1,
-    title: "Secure Asset Tracker",
-    description:
-      "Full-stack asset tracking platform built with Next.js and migrated to GraphQL APIs during my InPro Academy internship.",
-    image: "/images/project-1.svg",
-    tags: ["Next.js", "GraphQL", "TypeScript"],
-    github: "https://github.com/nepalisubasworks/secure-asset-tracker",
-    // live: "https://your-asset-tracker-link.vercel.app", // remove the // when hosted
-  },
-  {
-    id: 2,
     title: "Personal Developer Portfolio",
     description:
       "Responsive portfolio featuring interactive particles, scroll animations, and modular Next.js architecture.",
@@ -223,7 +213,7 @@ export const projects: ProjectItem[] = [
     // No live line here on purpose: this card shows GitHub only.
   },
   {
-    id: 3,
+    id: 2,
     title: "Student Registration Record System",
     description:
       "Academic record management web application created for fourth-semester System Analysis and Design.",
@@ -233,7 +223,7 @@ export const projects: ProjectItem[] = [
     // live: "https://your-php-hosting-link.com", // remove the // when hosted
   },
   {
-    id: 4,
+    id: 3,
     title: "Futsal Management System",
     description:
       "Work in progress: a Next.js web app for managing futsal court bookings, schedules, and players.",
