@@ -46,7 +46,7 @@ export interface ProjectItem {
   description: string;
   image: string;
   tags: string[];
-  github: string;
+  github?: string;
   live?: string;
 }
 
@@ -204,6 +204,16 @@ export const education: ResumeItem[] = [
 export const projects: ProjectItem[] = [
   {
     id: 1,
+    title: "Futsal Management System",
+    description:
+      "A futsal court booking and venue management platform with slot holds, split payments, teams, tournaments and role-based dashboards, built as four Next.js services on Vercel.",
+    image: "/images/futsal.png",
+    tags: ["Next.js", "TypeScript", "PostgreSQL", "Prisma"],
+    github: "https://github.com/nepalisubasworks/futsal", // only works once the repo is public
+    live: "https://futsal.subasnepali.com.np",
+  },
+  {
+    id: 2,
     title: "Personal Developer Portfolio",
     description:
       "Responsive portfolio featuring interactive particles, scroll animations, and modular Next.js architecture.",
@@ -213,7 +223,7 @@ export const projects: ProjectItem[] = [
     // No live line here on purpose: this card shows GitHub only.
   },
   {
-    id: 2,
+    id: 3,
     title: "Student Registration Record System",
     description:
       "Academic record management web application created for fourth-semester System Analysis and Design.",
@@ -221,16 +231,6 @@ export const projects: ProjectItem[] = [
     tags: ["HTML", "CSS", "PHP", "MySQL"],
     github: "https://github.com/nepalisubasworks/bs-university-student-system",
     // live: "https://your-php-hosting-link.com", // remove the // when hosted
-  },
-  {
-    id: 3,
-    title: "Futsal Management System",
-    description:
-      "Work in progress: a Next.js web app for managing futsal court bookings, schedules, and players.",
-    image: "/images/futsal.png",
-    tags: ["Next.js", "TypeScript", "In Progress"],
-    github: "https://github.com/nepalisubasworks",
-    // live: "https://your-futsal-link.vercel.app", // remove the // when hosted
   },
 ];
 /* ------------------------------------------------------------------ */

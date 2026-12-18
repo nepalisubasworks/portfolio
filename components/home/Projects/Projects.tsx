@@ -53,17 +53,20 @@ const Projects = () => {
 
                 {/* Links */}
                 <div className="mt-5 flex items-center space-x-5">
-                  <a
-                    href={project.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center space-x-2 text-sm font-medium text-white transition-colors hover:text-cyan-300"
-                  >
-                    <FaGithub />
-                    <span>GitHub</span>
-                  </a>
+                  {/* GitHub button only shows if the repository is public */}
+                  {project.github ? (
+                    <a
+                      href={project.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center space-x-2 text-sm font-medium text-white transition-colors hover:text-cyan-300"
+                    >
+                      <FaGithub />
+                      <span>GitHub</span>
+                    </a>
+                  ) : null}
 
-                  {/* Live button only shows if the project has a live link */}
+                  {/* The Live button only shows if the project has a live link */}
                   {project.live ? (
                     <a
                       href={project.live}
