@@ -217,7 +217,7 @@ export const projects: ProjectItem[] = [
     title: "Personal Developer Portfolio",
     description:
       "Responsive portfolio featuring interactive particles, scroll animations, and modular Next.js architecture.",
-    image: "/images/project-2.svg",
+    image: "/images/portfolio.png",
     tags: ["Next.js", "TypeScript", "Tailwind CSS"],
     github: "https://github.com/nepalisubasworks/portfolio",
     // No live line here on purpose: this card shows GitHub only.
